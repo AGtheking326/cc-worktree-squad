@@ -134,6 +134,33 @@ Inside your target repository:
 When you run 3-5 parallel tasks with Claude Code, branch/workdir collisions become the real boss fight.
 This CLI keeps each task isolated so you can focus on shipping.
 
+Troubleshooting
+Not inside a Git repository
+
+Run the command inside a Git repository directory.
+
+If needed, initialize one:
+
+git init
+Base branch not found
+
+Make sure the base branch exists (for example main or master).
+
+You can check available branches with:
+
+git branch -a
+tmux not installed (when using --tmux)
+
+Install tmux before using the --tmux option.
+
+Examples:
+
+# Ubuntu / Debian
+sudo apt install tmux
+
+# macOS (Homebrew)
+brew install tmux
+
 ## Development
 
 ```bash
